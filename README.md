@@ -1,8 +1,8 @@
 # Ember Maze
 
 [![make.fun competition](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200)
-[![rank](https://make.fun/badge/best-maze-game-20261212-1200/shinobu00013/ember-maze-20261212/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200)
-[![reward](https://make.fun/badge/best-maze-game-20261212-1200/shinobu00013/ember-maze-20261212/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200)
+[![rank](https://make.fun/badge/best-maze-game-20261212-1200/shinobu00013/ember-maze-20261212-r2/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200)
+[![reward](https://make.fun/badge/best-maze-game-20261212-1200/shinobu00013/ember-maze-20261212-r2/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200)
 
 An entry for the make.fun bounty [Make the best maze game](https://make.fun/bounty/best-maze-game-20261212-1200).
 
